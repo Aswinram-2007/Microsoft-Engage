@@ -1,0 +1,95 @@
+{
+  "challenge": "#28 \u2013 Engage / Student Developer Programs (Microsoft)",
+  "student": "Aswin Ram D (7376252AL111)",
+  "timestamp": "2026-12-28T18:02:26",
+  "score": "13/15",
+  "percentage": 86.7,
+  "sections": {
+    "Variables, Data Types & I/O": "3/3",
+    "Conditions & Loops": "3/3",
+    "Data Structures & Complexity": "3/3",
+    "Problem-Solving Fundamentals": "2/3",
+    "Debugging Fundamentals": "2/3"
+  },
+  "answers": {
+    "Q1": {
+      "chosen": "B",
+      "correct": "B",
+      "ok": true
+    },
+    "Q2": {
+      "chosen": "C",
+      "correct": "C",
+      "ok": true
+    },
+    "Q3": {
+      "chosen": "B",
+      "correct": "B",
+      "ok": true
+    },
+    "Q4": {
+      "chosen": "B",
+      "correct": "B",
+      "ok": true
+    },
+    "Q5": {
+      "chosen": "B",
+      "correct": "B",
+      "ok": true
+    },
+    "Q6": {
+      "chosen": "C",
+      "correct": "C",
+      "ok": true
+    },
+    "Q7": {
+      "chosen": "B",
+      "correct": "B",
+      "ok": true
+    },
+    "Q8": {
+      "chosen": "B",
+      "correct": "B",
+      "ok": true
+    },
+    "Q9": {
+      "chosen": "B",
+      "correct": "B",
+      "ok": true
+    },
+    "Q10": {
+      "chosen": "B",
+      "correct": "B",
+      "ok": true
+    },
+    "Q11": {
+      "chosen": "B",
+      "correct": "B",
+      "ok": true
+    },
+    "Q12": {
+      "chosen": "B",
+      "correct": "C",
+      "ok": false
+    },
+    "Q13": {
+      "chosen": "C",
+      "correct": "B",
+      "ok": false
+    },
+    "Q14": {
+      "chosen": "C",
+      "correct": "C",
+      "ok": true
+    },
+    "Q15": {
+      "chosen": "B",
+      "correct": "B",
+      "ok": true
+    }
+  },
+  "review_notes": [
+    "Q12: chose B, correct C - GET requests fetch resources without modifying server state.",
+    "Q13: chose C, correct B - If the loop variable never changes, the condition stays True indefinitely."
+  ]
+}
